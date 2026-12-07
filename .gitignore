@@ -1,0 +1,52 @@
+# C / Assembly build output
+*.o
+*.obj
+*.out
+a.out
+*.exe
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.d
+*.a
+*.so
+
+# STM32CubeIDE
+Debug/
+Release/
+.settings/
+.metadata/
+*.launch
+*.list
+*.su
+*.cyclo
+
+# Linux kernel modules
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.cmd
+.*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+*.symvers
+*.dtb
+*.dtbo
+
+# Editors / OS junk
+.vscode/
+.idea/
+*~
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.log
+*.zip
+*.tar.gz
